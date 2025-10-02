@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "..\\.."
+		},
+		{
+			"path": "..\\..\\..\\notes-keeper\\notes-keeper"
+		},
+		{
+			"path": "..\\..\\..\\react-task-tracker\\src"
+		}
+	],
+	"settings": {}
+}
